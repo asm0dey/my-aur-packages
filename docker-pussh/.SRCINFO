@@ -1,6 +1,6 @@
 pkgbase = docker-pussh
 	pkgdesc = Push docker images directly to remote servers without an external registry
-	pkgver = 0.3.0
+	pkgver = 0.4.3
 	pkgrel = 1
 	url = https://github.com/psviderski/unregistry
 	arch = any
@@ -8,7 +8,7 @@ pkgbase = docker-pussh
 	depends = docker
 	depends = bash
 	depends = openssh
-	source = docker-pussh-0.3.0::https://github.com/psviderski/unregistry/raw/refs/tags/v0.3.0/docker-pussh
-	sha256sums = 38f8f9c989a3ff571bc2540d03ec3d006da3b8706a3d4c57ed3c95d58944c57d
+	source = docker-pussh-0.4.3::https://github.com/psviderski/unregistry/raw/refs/tags/v0.4.3/docker-pussh
+	sha256sums = 3d97722b5f2804157f5ed65e7f2fa20695700c15a667b127d128f60a7527d5c8
 
 pkgname = docker-pussh
